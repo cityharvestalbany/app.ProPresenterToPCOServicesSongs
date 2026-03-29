@@ -1,0 +1,41 @@
+# -----------------------------
+# OS & System Files
+# -----------------------------
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# -----------------------------
+# Python & Environment
+# -----------------------------
+# Ignore the virtual environment folder (massive and machine-specific)
+venv/
+env/
+.venv/
+
+# Ignore Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# -----------------------------
+# Project Specific Output & Data
+# -----------------------------
+# Ignore the raw ProPresenter binary files
+*.pro
+
+# Ignore the locally generated CSV export
+ProPresenter_CCLI_Export.csv
+
+# Ignore the generated to-do checklist
+Needs_SongSelect_Import.txt
+
+# Ignore the massive text dump from the Protobuf Dumper
+Protobuf_Dump.txt
+
+# -----------------------------
+# Security
+# -----------------------------
+# Ignore environment variable files just in case you ever move your PAT credentials into one!
+.env
+.env.local
